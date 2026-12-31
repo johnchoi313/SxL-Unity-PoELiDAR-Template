@@ -2,6 +2,8 @@
 
 Start a room-scale installation in the MM127 lab with Unity **6000.7.1f1** and the **Built-in Render Pipeline**. This starter includes the reconstructed room, baked lighting and a fullscreen Game view. LiDAR input and device calibration are left for your installation.
 
+For sensor setup, see the [Better PoE LiDAR F1 Middleware repository](https://github.com/johnchoi313/Better_PoELiDAR_F1_Middleware).
+
 ## First run
 
 1. Choose **Use this template** on GitHub and clone your new repository.
